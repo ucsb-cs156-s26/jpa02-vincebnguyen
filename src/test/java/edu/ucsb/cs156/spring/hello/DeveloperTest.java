@@ -22,12 +22,25 @@ public class DeveloperTest {
 
     @Test
     public void getName_returns_correct_name() {
-        // TODO: Replace Chris G. with your name as shown on
-        // <https://bit.ly/cs156-s26-teams>
-        assertEquals("Chris G.", Developer.getName());
+        assertEquals("Vincent", Developer.getName());
     }
 
     // TODO: Add additional tests as needed to get to 100% jacoco line coverage, and
     // 100% mutation coverage (all mutants timed out or killed)
+
+     public void getGithubId_returns_correct_github_id() {
+        assertEquals("vincebnguyen", Developer.getGithubId());
+    }
+
+     public void getTeam_returns_correct_team() {
+        Team t = Developer.getTeam();
+        assertEquals("s26-04", t.getName());
+        assertTrue(t.getMembers().contains("Tanvi"), "Team should contain Tanvi");
+        assertTrue(t.getMembers().contains("Vanessa"), "Team should contain Vanessa");
+        assertTrue(t.getMembers().contains("Vincent"), "Team should contain Vincent");
+        assertTrue(t.getMembers().contains("Erik"), "Team should contain Erik");
+        assertTrue(t.getMembers().contains("Ertan"), "Team should contain Ertan");
+        assertTrue(t.getMembers().contains("Annie"), "Team should contain Annie");
+    }
 
 }
