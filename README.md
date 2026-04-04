@@ -1,17 +1,11 @@
 # jpa02-vincebnguyen
 
-* TODO: Correct the links to repo below, 
-  then delete this TODO.  Replace it with 
-  a link to your repo, e.g. 
+
 https://github.com/ucsb-cs156-s26/jpa02-vincebnguyen
 
 Repo: https://github.com/ucsb-cs156-s26/jpa02-vincebnguyen
 
-
-* TODO: Correct the "deployed at" link to app on Dokku
-  then delete this TODO.  Replace it with 
-  a link to your running app on Dokku, e.g.
-  https://jpa02-vincebnguyen.dokku-04.cs.ucsb.edu/
+https://jpa02-vincebnguyen.dokku-04.cs.ucsb.edu/
 
 Deployed at: https://jpa02-vincebnguyen.dokku-04.cs.ucsb.edu/
 
